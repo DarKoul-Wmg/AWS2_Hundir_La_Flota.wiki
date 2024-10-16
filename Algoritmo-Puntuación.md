@@ -12,7 +12,7 @@ Comportamiento:
 * Comparamos si la racha actual es mayor que la racha máxima de la partida; si es así, la almacenamos y reiniciamos la racha a 0: 
 
 ***
-
+```javascript
 lastHit = false;
 if (streak > maxStreak) {
    maxStreak = streak; // Guardar racha máxima para aplicarla al final de la partida
@@ -23,6 +23,7 @@ if (streak > 0) {
 streak = 0;
 actionPoints = actionPoints - 250; // Restamos 250 puntos por fallo
 
+```
 ***
 
 # Formula de las Rachas:
@@ -31,10 +32,11 @@ Los puntos totales que pasarán al ranking son la suma de:
 * Todo esto se multiplica por la racha máxima de la partida.
 
 ***
+``` javascript
 stopChronometer(); // Paramos el reloj
 if (streak == 0) {
     streak = 1; // Vamos a multiplicar la racha actual, así que debemos evitar el 0
 }
 let totalPoints = (roundedPoints + (actionPoints * streak)) * maxStreak;
-
+```
 ***
