@@ -1,6 +1,8 @@
 # Descripción general:
 
+```javascript
 ### timerPoints = 100000 * ((9 / Math.pow(100, (totalSeconds / 300))) + 1);
+```
 
 Esta fórmula añade un multiplicador a un valor inicial, que es 100,000.
 Comportamiento:
