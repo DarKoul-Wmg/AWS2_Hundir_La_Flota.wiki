@@ -13,15 +13,15 @@ Comportamiento:
 
 ***
 
-### lastHit = false;
-### if (streak > maxStreak) {
-###     maxStreak = streak; // Guardar racha máxima para aplicarla al final de la partida
-### }
-### if (streak > 0) {
-###     actionPoints = actionPoints * streak; // Al finalizar la racha existente, multiplicar puntos de aciertos por racha y reiniciar la racha a 0
-### }
-### streak = 0;
-### actionPoints = actionPoints - 250; // Restamos 250 puntos por fallo
+lastHit = false;
+if (streak > maxStreak) {
+   maxStreak = streak; // Guardar racha máxima para aplicarla al final de la partida
+}
+if (streak > 0) {
+     actionPoints = actionPoints * streak; // Al finalizar la racha existente, multiplicar puntos de aciertos por racha y reiniciar la racha a 0
+}
+streak = 0;
+actionPoints = actionPoints - 250; // Restamos 250 puntos por fallo
 
 ***
 
