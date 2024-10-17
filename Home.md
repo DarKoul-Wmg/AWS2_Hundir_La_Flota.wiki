@@ -6,7 +6,7 @@ Descripción: Este proyecto es un juego interactivo en línea inspirado en el cl
 
 ### Miembros del Grupo:
 - Marta Arévalo Prieto
-- Juan Pachón Guerra
+- Javier Pachón Guerra
 - William Molina Galán
 
 ### Tecnologías y Herramientas usadas:
