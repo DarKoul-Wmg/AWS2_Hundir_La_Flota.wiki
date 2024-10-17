@@ -10,21 +10,21 @@ La paleta de colores del juego está seleccionada para reflejar el ambiente play
 
 | Color       | Ejemplo                       |
 |-------------|-------------------------------|
-| 993341     | ![#993341](https://via.placeholder.com/30/993341/000000?text=+) |
-| E398B0     | ![#E398B0](https://via.placeholder.com/30/E398B0/000000?text=+) |
-| EA7974     | ![#EA7974](https://via.placeholder.com/30/EA7974/000000?text=+) |
-| EF5D3D     | ![#EF5D3D](https://via.placeholder.com/30/EF5D3D/000000?text=+) |
-| FBC092     | ![#FBC092](https://via.placeholder.com/30/FBC092/000000?text=+) |
-| FBDE9B     | ![#FBDE9B](https://via.placeholder.com/30/FBDE9B/000000?text=+) |
+| 993341      | ![#993341](https://via.placeholder.com/30/993341/000000?text=+) |
+| E398B0      | ![#E398B0](https://via.placeholder.com/30/E398B0/000000?text=+) |
+| EA7974      | ![#EA7974](https://via.placeholder.com/30/EA7974/000000?text=+) |
+| EF5D3D      | ![#EF5D3D](https://via.placeholder.com/30/EF5D3D/000000?text=+) |
+| FBC092      | ![#FBC092](https://via.placeholder.com/30/FBC092/000000?text=+) |
+| FBDE9B      | ![#FBDE9B](https://via.placeholder.com/30/FBDE9B/000000?text=+) |
 
 ### Colores Fríos
 
 | Color       | Ejemplo                       |
 |-------------|-------------------------------|
 | 39284E      | ![#39284E](https://via.placeholder.com/30/39284E/000000?text=+) |
-| 3C3A3E     | ![#3C3A3E](https://via.placeholder.com/30/3C3A3E/000000?text=+) |
-| 6F2DBD     | ![#6F2DBD](https://via.placeholder.com/30/6F2DBD/000000?text=+) |
-| A663CC     | ![#A663CC](https://via.placeholder.com/30/A663CC/000000?text=+) |
-| B298DC     | ![#B298DC](https://via.placeholder.com/30/B298DC/000000?text=+) |
-| B9FAF8    | ![#B9FAF8](https://via.placeholder.com/30/B9FAF8/000000?text=+) |
+| 3C3A3E      | ![#3C3A3E](https://via.placeholder.com/30/3C3A3E/000000?text=+) |
+| 6F2DBD      | ![#6F2DBD](https://via.placeholder.com/30/6F2DBD/000000?text=+) |
+| A663CC      | ![#A663CC](https://via.placeholder.com/30/A663CC/000000?text=+) |
+| B298DC      | ![#B298DC](https://via.placeholder.com/30/B298DC/000000?text=+) |
+| B9FAF8      | ![#B9FAF8](https://via.placeholder.com/30/B9FAF8/000000?text=+) |
 
