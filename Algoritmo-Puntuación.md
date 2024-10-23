@@ -28,10 +28,11 @@ actionPoints = actionPoints - 250; // Restamos 250 puntos por fallo
 ```
 ***
 
-# Formula de las Rachas:
-Los puntos totales que pasarán al ranking son la suma de:
+# Total de la puntuación:
+Si el jugador gana los puntos totales que pasarán al ranking son la suma de:
 * Puntos de tiempo + (Puntos de celdas * Racha actual)
 * Todo esto se multiplica por la racha máxima de la partida.
+* También se suman 200.000 puntos extra por victoria.
 
 ***
 ``` javascript
@@ -39,6 +40,6 @@ stopChronometer(); // Paramos el reloj
 if (streak == 0) {
     streak = 1; // Vamos a multiplicar la racha actual, así que debemos evitar el 0
 }
-let totalPoints = (roundedPoints + (actionPoints * streak)) * maxStreak;
+let totalPoints = 200000+(roundedPoints + (actionPoints * streak)) * maxStreak;
 ```
 ***
